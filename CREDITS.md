@@ -12,9 +12,9 @@ Citing the original PSI version alone is sufficient. My contribution is to make 
 
 ## This port
 
-Eremey Valetov adapted the PSI solver for 64-bit Windows and Linux. The port includes a command-line interface, an optional editor and an offline HTML report. It builds on the [PSI Fortran source](https://github.com/cenit/Transport/blob/65a563237051954e4164a7d5d90eb69e14571a63/linux-macOS/Transport/sources/translin.f) preserved in the cenit/Transport mirror. The [PSI readme](https://github.com/cenit/Transport/blob/65a563237051954e4164a7d5d90eb69e14571a63/linux-macOS/Transport/README.md) identifies the earlier authors. David C. Carey rewrote the solver and Urs Rohrer extended it at SIN and PSI.
+Eremey Valetov adapted the PSI solver for 64-bit Windows and Linux. The port includes a command-line interface, an optional editor and an offline HTML report. It builds on the [PSI Fortran source](https://github.com/cenit/Transport/blob/65a563237051954e4164a7d5d90eb69e14571a63/linux-macOS/Transport/sources/translin.f) preserved in the cenit/Transport mirror. The [PSI readme](https://github.com/cenit/Transport/blob/65a563237051954e4164a7d5d90eb69e14571a63/linux-macOS/Transport/README.md) identifies the earlier authors. David C. Carey rewrote TRANSPORT at Fermilab in 1971 and 1972. Urs Rohrer later extended it at SIN and PSI.
 
-Both executables derive from the Linux Fortran source and run without the original graphical framework. The version number `1.0.0` identifies this independent port. The repository contains documentation only. Each release archive contains the modified executable, examples and editor.
+Both executables derive from the Linux Fortran source and run without the original graphical framework. The version number `1.0.0` identifies this independent port. The repository contains documentation only. Each release archive contains the executable, examples and editor.
 
 ## Components
 
