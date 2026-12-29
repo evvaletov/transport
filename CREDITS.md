@@ -8,6 +8,8 @@ In the [original PSI notice](https://web.archive.org/web/20250218102604id_/https
 
 > PSI Graphic Transport Framework by U. Rohrer based on a CERN-SLAC-FERMILAB version by K.L. Brown et al.
 
+Citing the original PSI version alone is sufficient. My contribution is to make TRANSPORT build and run on modern Windows and Linux. A brief acknowledgement of my build is welcome but optional.
+
 ## This port
 
 Eremey Valetov adapted the PSI solver for 64-bit Windows and Linux. The port includes a command-line interface, an optional editor and an offline HTML report. It builds on the [PSI Fortran source](https://github.com/cenit/Transport/blob/65a563237051954e4164a7d5d90eb69e14571a63/linux-macOS/Transport/sources/translin.f) preserved in the cenit/Transport mirror. The [PSI readme](https://github.com/cenit/Transport/blob/65a563237051954e4164a7d5d90eb69e14571a63/linux-macOS/Transport/README.md) identifies the earlier authors. David C. Carey rewrote the solver and Urs Rohrer extended it at SIN and PSI.
